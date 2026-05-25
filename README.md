@@ -168,17 +168,17 @@ The project evaluates:
 ## Accuracy-Latency Trade-off
 
 <p align="center">
-  <img src="assets/05_tradeoff_acc_vs_latency_ALL_feature_set_filtered" width="700">
+  <img src="assets/05_tradeoff_acc_vs_latency_ALL_feature_set_filtered.png" width="700">
 </p>
 
 ## Landmark Importance Visualization
 
 <p align="center">
-  <img src="assets/nn_topK_landmarks_win4_hop2" width="700">
+  <img src="assets/nn_topK_landmarks_win4_hop2.png" width="700">
 </p>
 
 <p align="center">
-  <img src="assets/nn_topK_landmarks_win4_hop2_fxeps" width="700">
+  <img src="assets/nn_topK_landmarks_win4_hop2_fxeps.png" width="700">
 </p>
 
 # Comparison with WakeUp Driver
@@ -197,11 +197,11 @@ The study compares:
 Visualization of Highlighted Results Obtained:
 
 <p align="center">
-  <img src="assets/wakeup_vs_pipeline_f1_win4_hop2" width="700">
+  <img src="assets/wakeup_vs_pipeline_f1_win4_hop2.png" width="700">
 </p>
 
 <p align="center">
-  <img src="assets/wakeup_vs_pipeline_f1_latency_win4_hop2" width="700">
+  <img src="assets/wakeup_vs_pipeline_f1_latency_win4_hop2.png" width="700">
 </p>
 
 
