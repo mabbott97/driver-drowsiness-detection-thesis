@@ -1,0 +1,88 @@
+single_features:
+  - perclos
+  - blinks_per_min
+  - mcd_sec
+  - ear_mean
+  - ear_std
+  - eye_valid_ratio
+  - mar_mean
+  - mar_max
+  - time_mar_high_sec
+  - tilt_abs_mean
+  - tilt_var
+  - tilt_time_high_sec
+  - yaw_range
+  - eyecurv_mean
+  - eyecurv_max
+  - time_eyecurv_high_sec
+
+core_sets:
+  eyes:
+    - perclos
+    - ear_mean
+
+  mouth:
+    - mar_mean
+
+  pose:
+    - yaw_range
+    - tilt_var
+
+  curvature:
+    - time_eyecurv_high_sec
+
+combined_sets:
+  eyes_mouth:
+    - perclos
+    - ear_mean
+    - mar_mean
+
+  eyes_pose:
+    - perclos
+    - ear_mean
+    - yaw_range
+    - tilt_var
+
+  eyes_curvature:
+    - perclos
+    - ear_mean
+    - time_eyecurv_high_sec
+
+  mouth_pose:
+    - mar_mean
+    - yaw_range
+    - tilt_var
+
+  eyes_mouth_pose:
+    - perclos
+    - ear_mean
+    - mar_mean
+    - yaw_range
+    - tilt_var
+
+  eyes_mouth_curvature:
+    - perclos
+    - ear_mean
+    - mar_mean
+    - time_eyecurv_high_sec
+
+  mouth_pose_curvature:
+    - mar_mean
+    - yaw_range
+    - tilt_var
+    - time_eyecurv_high_sec
+
+  eyes_pose_curvature:
+    - perclos
+    - ear_mean
+    - yaw_range
+    - tilt_var
+    - time_eyecurv_high_sec
+
+  all_core:
+    - perclos
+    - ear_mean
+    - mar_mean
+    - yaw_range
+    - tilt_var
+    - time_eyecurv_high_sec

@@ -1,0 +1,92 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+conda-env/
+
+# IDE / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Environment variables
+.env
+.env.*
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+*.log
+
+# Raw datasets and large media
+data/raw/*
+!data/raw/.gitkeep
+
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# Generated frames
+data/frames/*
+!data/frames/.gitkeep
+
+# Generated feature files
+data/features/*
+!data/features/.gitkeep
+
+# Generated landmarks
+data/landmarks/*
+!data/landmarks/.gitkeep
+
+# Generated temporal windows
+data/windows/*
+!data/windows/.gitkeep
+
+# External or heavy models
+models/*
+!models/README.md
+
+*.h5
+*.keras
+*.pkl
+*.joblib
+*.dat
+*.pt
+*.pth
+*.onnx
+
+# Intermediate/generated results
+results/intermediate/
+results/runtime_eval/
+results/compare_wakeup/
+results/nn_landmarks/
+results/sensitivity/
+
+# Keep final report folders versioned
+!results/
+!results/README.md
+!results/report/
+!results/report/**/
+!results/report/**/.gitkeep
+
+# Large compressed files
+*.zip
+*.rar
+*.7z
+*.tar
+*.tar.gz
+
+# Temporary Excel/Office files
+~$*
+*.tmp
+*.bak

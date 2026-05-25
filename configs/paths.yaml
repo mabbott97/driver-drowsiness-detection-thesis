@@ -1,0 +1,42 @@
+project_root: .
+
+data:
+  raw_dir: data/raw
+  frames_dir: data/frames
+  features_dir: data/features
+  landmarks_dir: data/landmarks
+  windows_dir: data/windows
+
+  dataset:
+    testing_dir: data/raw/Testing_Dataset
+    training_evaluation_dir: data/raw/Training_Evaluation_Dataset
+
+    training_dirs:
+      - data/raw/Training_Evaluation_Dataset/Training_Dataset
+      - data/raw/Training_Evaluation_Dataset/Training Dataset
+      - data/raw/Training_Evaluation_Dataset/Training
+
+    evaluation_dirs:
+      - data/raw/Training_Evaluation_Dataset/Evaluation_Dataset
+      - data/raw/Training_Evaluation_Dataset/Evaluation Dataset
+      - data/raw/Training_Evaluation_Dataset/Evaluation
+
+splits:
+  splits_dir: splits
+  train_subjects: splits/subjects_train.txt
+  eval_subjects: splits/subjects_eval.txt
+  test_subjects: splits/subjects_test.txt
+
+results:
+  results_dir: results
+  report_dir: results/report
+  metrics_report_dir: results/report/metrics
+  runtime_report_dir: results/report/runtime
+  sensitivity_report_dir: results/report/sensitivity
+  landmarks_report_dir: results/report/landmarks
+  compare_report_dir: results/report/compare
+  quality_report_dir: results/report/quality
+
+models:
+  models_dir: models
+  wakeup_models_dir: models/wakeup_models

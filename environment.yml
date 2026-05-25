@@ -1,0 +1,22 @@
+name: driver-drowsiness-detection-thesis
+
+channels:
+  - conda-forge
+  - defaults
+
+dependencies:
+  - python=3.10
+  - pip
+  - numpy
+  - pandas
+  - scikit-learn
+  - matplotlib
+  - tqdm
+  - pyyaml
+  - joblib
+  - pip:
+      - opencv-python
+      - mediapipe
+      - tensorflow
+      - imutils
+      - dlib

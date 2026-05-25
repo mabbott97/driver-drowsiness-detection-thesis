@@ -1,0 +1,20 @@
+windows:
+  - tag: win2_hop1
+    window_seconds: 2
+    hop_seconds: 1
+
+  - tag: win3_hop1
+    window_seconds: 3
+    hop_seconds: 1
+
+  - tag: win4_hop2
+    window_seconds: 4
+    hop_seconds: 2
+
+  - tag: win6_hop3
+    window_seconds: 6
+    hop_seconds: 3
+
+  - tag: win8_hop4
+    window_seconds: 8
+    hop_seconds: 4
